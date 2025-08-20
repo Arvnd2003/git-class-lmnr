@@ -25,4 +25,6 @@ command for remote repository
    ex : git remote add origin https://github.com/Arvnd2003/git-class-lmnr.git
     this name origin is now a shortcut for this path link    
 
-    git remote -v = for liting remote
+    git remote -v = for liting remote/ if u forgot the name (in this case origin)
+
+    
