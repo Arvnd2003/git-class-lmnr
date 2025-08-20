@@ -1,0 +1,20 @@
+For listing config details 
+   git config--list 
+
+adding username
+   git config --global user.name "username"
+
+addi   email
+   git config --global user.email "usermail"
+
+initialising
+   git --init
+
+listing untracked files
+   git status
+
+adding untracked file to staging area
+   git add -A
+
+adding staged file to local repository
+   git commit -m "message"           
